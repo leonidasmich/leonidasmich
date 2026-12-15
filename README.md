@@ -13,4 +13,4 @@ I have about 5 years of experience building software, with a focus on e-commerce
 - Helping businesses use their data for decisions
 
 ## Background
-Studied accounting and worked as an accounting assistant for about 2 years before moving into software. Currently studying Informatics alongside my work. I take on selected freelance projects and I'm happy to share advice on topics I know well.
+Studied accounting and worked as an accounting assistant for about 2 years before moving into software. Currently studying Computer Science alongside my work. I take on selected freelance projects and I'm happy to share advice on topics I know well.
