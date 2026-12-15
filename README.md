@@ -1,4 +1,4 @@
-# Leonidas Michalopoulos (Λεωνίδας Μιχαλόπουλος)
+# Leonidas Michalopoulos
 
 Software Developer | E-commerce Systems, based in Greece.
 
